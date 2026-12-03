@@ -34,3 +34,18 @@ Official repository for the ROWD Network — an independent Layer 1 blockchain b
 See [docs/roadmap.md](docs/roadmap.md) for the development roadmap.
 
 ## Repository Structure
+
+
+## Getting Started
+
+### Prerequisites
+
+- Rust 1.75 or later (stable)
+- Cargo
+
+### Build
+
+```bash
+cargo build --workspace
+```
+
