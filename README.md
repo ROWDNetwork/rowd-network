@@ -49,3 +49,12 @@ See [docs/roadmap.md](docs/roadmap.md) for the development roadmap.
 cargo build --workspace
 ```
 
+### Test
+
+```bash
+cargo test --workspace
+```
+
+cargo run -p rowd-node -- --help
+cargo run -p rowd-node -- --verbose
+
