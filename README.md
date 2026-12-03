@@ -55,6 +55,18 @@ cargo build --workspace
 cargo test --workspace
 ```
 
+### Run the Node CLI
+
+Show available command-line options:
+
+```bash
 cargo run -p rowd-node -- --help
+```
+
+Run with verbose output:
+
+```bash
 cargo run -p rowd-node -- --verbose
+```
+
 
